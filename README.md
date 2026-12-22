@@ -5,6 +5,7 @@ A curated list of the best 3D printing tools, resources, and communities.
 ## Tools & Databases
 - **[3DPUT — 3D Printing Filament Settings](https://3dput.com)** — Comprehensive filament settings database and printer comparison tool. Find optimal settings for any printer + filament combo.
 - **[Sailing Yacht Database](https://info.sailboats.fr)** — (Bonus) Compare 200+ sailing yacht specifications — built by the same creator.
+- [3DPlotter.app](https://3dplotter.app/) – Browser-based SVG and single-line text to G-code generator for turning 3D printers into pen plotters with dry-run presets
 
 ## Slicing Software
 - [PrusaSlicer](https://www.prusa3d.com/prusaslicer/) — Free, open-source slicer
