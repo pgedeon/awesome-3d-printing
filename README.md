@@ -4,6 +4,7 @@ A curated list of the best 3D printing tools, resources, and communities.
 
 ## Tools & Databases
 - **[3DPUT — 3D Printing Filament Settings](https://3dput.com)** — Comprehensive filament settings database and printer comparison tool. Find optimal settings for any printer + filament combo.
+- **[AnyPlan 3D Print Cost Calculator](https://anyplan.site/tools/3d-print-cost-calculator/)** — Free browser calculator for filament cost, electricity, labor, and markup, with inch/millimeter toggle and PDF export. Runs locally, no login.
 - **[Sailing Yacht Database](https://info.sailboats.fr)** — (Bonus) Compare 200+ sailing yacht specifications — built by the same creator.
 
 ## Slicing Software
